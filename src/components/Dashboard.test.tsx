@@ -3,7 +3,7 @@ import Dashboard from './Dashboard';
 import { vi, describe, it, expect, beforeEach } from 'vitest';
 
 // Mock fetch
-global.fetch = vi.fn();
+globalThis.fetch = vi.fn();
 
 describe('Dashboard Component', () => {
   beforeEach(() => {
